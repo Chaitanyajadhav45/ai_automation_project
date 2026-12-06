@@ -1,0 +1,4 @@
+WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+WebElement cardNumber = wait.until(
+        ExpectedConditions.visibilityOfElementLocated(By.id("payment-card-number")));
+cardNumber.sendKeys(TEST_CARD);

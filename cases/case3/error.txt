@@ -1,0 +1,2 @@
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: payment-card-number (tried for 10 second(s) with 500 milliseconds interval)
+	at tests.CheckoutTest.enterCardDetails(CheckoutTest.java:48)

@@ -1,0 +1,3 @@
+WebElement button = driver.findElement(By.id("submit"));
+driver.navigate().refresh();
+button.click();

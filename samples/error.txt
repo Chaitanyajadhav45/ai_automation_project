@@ -1,0 +1,2 @@
+org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+	at LoginTest.submitForm(LoginTest.java:3)

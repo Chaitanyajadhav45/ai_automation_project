@@ -1,0 +1,3 @@
+driver.get("https://example.com/products/42");
+WebElement addToCart = driver.findElement(By.id("add-to-cart"));
+addToCart.click();

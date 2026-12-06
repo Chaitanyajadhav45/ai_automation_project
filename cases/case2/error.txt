@@ -1,0 +1,3 @@
+org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button id="add-to-cart" class="btn btn-primary">...</button> is not clickable at point (640, 520). Other element would receive the click: <div class="cookie-banner">...</div>
+  (Session info: chrome=120.0.6099.109)
+	at tests.CartTest.addItemToCart(CartTest.java:34)

@@ -1,0 +1,4 @@
+driver.get("https://example.com/login");
+driver.findElement(By.id("username")).sendKeys("testuser");
+driver.findElement(By.id("password")).sendKeys("secret123");
+driver.findElement(By.id("login-btn")).click();
